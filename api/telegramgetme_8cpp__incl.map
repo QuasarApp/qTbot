@@ -1,22 +1,22 @@
 <map id="src/qTbot/src/private/requests/telegramgetme.cpp" name="src/qTbot/src/private/requests/telegramgetme.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="390,5,605,45"/>
-<area shape="rect" id="Node000002" href="$telegramgetme_8h.html" title=" " alt="" coords="430,93,565,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="500,46,500,79,495,79,495,46"/>
-<area shape="rect" id="Node000003" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="411,167,584,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="500,119,500,153,495,153,495,119"/>
-<area shape="rect" id="Node000004" href="$irequest_8h.html" title=" " alt="" coords="296,240,424,265"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="476,194,396,236,393,231,474,190"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="503,313,563,339"/>
-<area shape="poly" id="edge10_Node000003_Node000007" title=" " alt="" coords="503,192,530,299,525,301,498,193"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="535,240,614,265"/>
-<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="512,190,554,229,550,232,508,194"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="5,313,120,339"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="313,268,125,313,123,307,312,263"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="145,313,242,339"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="334,268,234,310,232,305,332,263"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="389,263,493,306,491,310,387,268"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="266,313,337,339"/>
-<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="352,267,321,305,317,301,348,264"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="361,313,479,339"/>
-<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="372,264,404,301,399,305,368,267"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="386,5,600,50"/>
+<area shape="rect" id="Node000002" href="$telegramgetme_8h.html" title=" " alt="" coords="426,98,560,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="495,48,496,84,491,81,492,53"/>
+<area shape="rect" id="Node000003" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="407,174,579,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="495,124,495,159,491,157,492,128"/>
+<area shape="rect" id="Node000004" href="$irequest_8h.html" title=" " alt="" coords="294,249,421,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="471,201,396,244,394,239,466,203"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="498,325,558,353"/>
+<area shape="poly" id="edge10_Node000003_Node000007" title=" " alt="" coords="498,200,524,311,519,308,494,203"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="530,249,608,277"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="508,199,548,239,542,238,506,204"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,325,120,353"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="305,280,131,323,130,318,304,275"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="144,325,240,353"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="330,277,236,321,234,316,325,278"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="388,275,486,319,481,319,387,280"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="264,325,333,353"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="349,276,320,315,317,311,344,279"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="357,325,474,353"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="369,275,398,314,393,312,367,280"/>
 </map>

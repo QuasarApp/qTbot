@@ -1,32 +1,32 @@
 <map id="qTbot::iRequest::setPriority" name="qTbot::iRequest::setPriority">
-<area shape="rect" id="Node000001" title="setPriority This method sets a new priority for the request." alt="" coords="849,209,1048,235"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1iRequest.html#ac100a1f4141b19074330678d3fdab200" title="method returns the method of the request." alt="" coords="603,5,785,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="931,199,879,126,842,86,800,52,758,33,760,28,803,48,846,82,883,123,935,196"/>
-<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramEditMessage.html#a6eb05597473c15b894d9cf079b4b9e84" title="TelegramEditMessage prepares the edit request." alt="" coords="320,161,531,201"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="928,200,875,145,840,117,800,96,743,79,695,75,647,82,587,97,550,109,514,126,455,163,452,158,511,122,548,104,586,91,646,77,695,70,744,74,802,92,843,113,879,141,932,197"/>
-<area shape="rect" id="Node000006" href="$classqTbot_1_1TelegramGetUpdate.html#acda49ec7328362c175ac10e75f901f83" title="TelegramGetUpdate sends a request for updates. You will get the response immediately or after 60 seco..." alt="" coords="595,106,793,146"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="908,206,800,160,766,149,767,144,802,156,910,201"/>
-<area shape="rect" id="Node000007" href="$classqTbot_1_1TelegramSendContact.html#a3a4ecec4b33ab89bdb5bb548e1a3f1a5" title="TelegramSendContact prepares the send contact request." alt="" coords="589,170,799,210"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="835,210,799,206,799,201,836,205"/>
-<area shape="rect" id="Node000008" href="$classqTbot_1_1TelegramSendFile.html#af07e3d2b0ecd6daa1db5a14ae4961ec6" title="TelegramSendFile prepares the send file request from a file." alt="" coords="603,234,785,274"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="836,239,786,245,785,240,835,234"/>
-<area shape="rect" id="Node000009" href="$classqTbot_1_1TelegramSendFile.html#acf61819c1973e4474739e76174e765db" title="TelegramSendFile prepares the send file request from a byte array." alt="" coords="603,426,785,466"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="937,249,916,286,886,331,848,377,803,416,781,428,779,424,800,412,844,373,882,328,912,283,933,246"/>
-<area shape="rect" id="Node000014" href="$classqTbot_1_1TelegramSendLocation.html#a130b75253b189fa35b536fa5c469614f" title="TelegramSendLocation prepares the send location request." alt="" coords="587,362,801,402"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="929,247,875,300,840,328,803,352,777,364,774,359,800,348,837,324,872,296,925,243"/>
-<area shape="rect" id="Node000015" href="$classqTbot_1_1TelegramSendMsg.html#a591da8958424ea85af9dadd4e9cf6634" title="TelegramSendMsg This object sends a message to the telegram server." alt="" coords="601,298,787,338"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="910,243,802,288,767,300,766,295,800,284,908,238"/>
-<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html#a4678543cdf1371f548f1ff613a144225" title="makeUpload This method prepares the data to upload." alt="" coords="318,5,533,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="589,21,533,21,533,15,589,15"/>
-<area shape="rect" id="Node000005" href="$classqTbot_1_1TelegramEditMessageReplyMarkup.html#a6171d8f3924a9fd431d26240d0a0b0be" title="TelegramEditMessageReplyMarkup prepares the edit reply markup request." alt="" coords="5,153,264,208"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="306,183,264,183,264,178,306,178"/>
-<area shape="rect" id="Node000010" href="$classqTbot_1_1TelegramSendDocument.html#a1f404137f03c760ee60458cf40081fdf" title="TelegramSendDocument prepares the send document request from a file." alt="" coords="312,458,539,498"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="589,461,539,467,538,462,589,456"/>
-<area shape="rect" id="Node000011" href="$classqTbot_1_1TelegramSendDocument.html#a5cf82bce9e3d83de34a36419821c8c19" title="TelegramSendDocument prepares the send document request from a byte array." alt="" coords="312,522,539,562"/>
-<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="637,474,540,513,503,524,501,519,538,507,635,469"/>
-<area shape="rect" id="Node000012" href="$classqTbot_1_1TelegramSendPhoto.html#a791266a035dde5811847002d2a99b9dc" title="TelegramSendPhoto prepares the send photo request from a file." alt="" coords="327,330,523,370"/>
-<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="603,424,585,416,561,400,537,384,508,373,509,368,540,380,564,396,588,412,605,419"/>
-<area shape="rect" id="Node000013" href="$classqTbot_1_1TelegramSendPhoto.html#afb94a0c404ad0b2a57579fe26a7318ab" title="TelegramSendPhoto prepares the send photo request from a byte array." alt="" coords="327,394,523,434"/>
-<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="589,436,523,428,524,423,590,431"/>
-<area shape="poly" id="edge15_Node000015_Node000004" title=" " alt="" coords="603,296,585,288,511,246,451,203,454,199,513,241,588,284,605,291"/>
+<area shape="rect" id="Node000001" title="setPriority This method sets a new priority for the request." alt="" coords="845,220,1044,248"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1iRequest.html#ac100a1f4141b19074330678d3fdab200" title="method returns the method of the request." alt="" coords="600,5,781,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="926,206,905,173,875,131,838,89,796,53,761,36,761,31,799,49,842,85,879,128,909,170,931,207"/>
+<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramEditMessage.html#a6eb05597473c15b894d9cf079b4b9e84" title="TelegramEditMessage prepares the edit request." alt="" coords="319,169,528,214"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="923,207,901,180,871,149,836,120,796,98,739,79,692,75,644,82,585,98,547,112,511,131,453,170,450,166,509,126,545,107,583,93,643,77,692,70,740,74,798,93,839,115,875,145,905,177,928,208"/>
+<area shape="rect" id="Node000006" href="$classqTbot_1_1TelegramGetUpdate.html#acda49ec7328362c175ac10e75f901f83" title="TelegramGetUpdate sends a request for updates. You will get the response immediately or after 60 seco..." alt="" coords="592,108,789,152"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="899,213,796,167,766,155,765,150,798,162,905,212"/>
+<area shape="rect" id="Node000007" href="$classqTbot_1_1TelegramSendContact.html#a3a4ecec4b33ab89bdb5bb548e1a3f1a5" title="TelegramSendContact prepares the send contact request." alt="" coords="586,177,795,222"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="827,219,795,216,795,211,832,218"/>
+<area shape="rect" id="Node000008" href="$classqTbot_1_1TelegramSendFile.html#af07e3d2b0ecd6daa1db5a14ae4961ec6" title="TelegramSendFile prepares the send file request from a file." alt="" coords="600,246,781,291"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="828,250,783,259,781,254,833,249"/>
+<area shape="rect" id="Node000009" href="$classqTbot_1_1TelegramSendFile.html#acf61819c1973e4474739e76174e765db" title="TelegramSendFile prepares the send file request from a byte array." alt="" coords="600,454,781,499"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="933,260,913,303,883,352,845,401,799,444,779,456,777,451,796,440,841,398,879,349,908,300,929,263"/>
+<area shape="rect" id="Node000014" href="$classqTbot_1_1TelegramSendLocation.html#a130b75253b189fa35b536fa5c469614f" title="TelegramSendLocation prepares the send location request." alt="" coords="584,385,797,430"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="925,258,871,318,836,348,799,375,775,387,773,382,796,370,833,344,867,314,920,261"/>
+<area shape="rect" id="Node000015" href="$classqTbot_1_1TelegramSendMsg.html#a591da8958424ea85af9dadd4e9cf6634" title="TelegramSendMsg This object sends a message to the telegram server." alt="" coords="598,316,783,360"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="905,254,798,306,766,317,765,312,796,301,900,256"/>
+<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html#a4678543cdf1371f548f1ff613a144225" title="makeUpload This method prepares the data to upload." alt="" coords="317,5,530,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="582,20,531,22,529,17,586,18"/>
+<area shape="rect" id="Node000005" href="$classqTbot_1_1TelegramEditMessageReplyMarkup.html#a6171d8f3924a9fd431d26240d0a0b0be" title="TelegramEditMessageReplyMarkup prepares the edit reply markup request." alt="" coords="5,160,263,222"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="301,193,264,194,262,189,305,190"/>
+<area shape="rect" id="Node000010" href="$classqTbot_1_1TelegramSendDocument.html#a1f404137f03c760ee60458cf40081fdf" title="TelegramSendDocument prepares the send document request from a file." alt="" coords="311,489,536,534"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="582,491,537,499,536,494,587,490"/>
+<area shape="rect" id="Node000011" href="$classqTbot_1_1TelegramSendDocument.html#a5cf82bce9e3d83de34a36419821c8c19" title="TelegramSendDocument prepares the send document request from a byte array." alt="" coords="311,558,536,603"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="632,505,537,548,503,560,502,555,535,543,626,506"/>
+<area shape="rect" id="Node000012" href="$classqTbot_1_1TelegramSendPhoto.html#a791266a035dde5811847002d2a99b9dc" title="TelegramSendPhoto prepares the send photo request from a file." alt="" coords="326,350,521,395"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="594,448,583,444,558,427,535,409,508,398,509,393,537,405,562,422,585,440,599,448"/>
+<area shape="rect" id="Node000013" href="$classqTbot_1_1TelegramSendPhoto.html#afb94a0c404ad0b2a57579fe26a7318ab" title="TelegramSendPhoto prepares the send photo request from a byte array." alt="" coords="326,420,521,464"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="582,463,522,457,522,452,587,462"/>
+<area shape="poly" id="edge15_Node000015_Node000004" title=" " alt="" coords="595,309,583,306,509,261,452,217,452,211,512,256,585,301,600,309"/>
 </map>

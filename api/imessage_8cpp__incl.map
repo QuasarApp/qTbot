@@ -1,21 +1,21 @@
 <map id="src/qTbot/src/public/qTbot/messages/imessage.cpp" name="src/qTbot/src/public/qTbot/messages/imessage.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="231,5,457,45"/>
-<area shape="rect" id="Node000002" href="$imessage_8h.html" title=" " alt="" coords="295,93,393,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="347,46,347,79,341,79,341,46"/>
-<area shape="rect" id="Node000003" href="$ijsonbasedupdate_8h.html" title=" " alt="" coords="249,167,439,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,119,347,153,341,153,341,119"/>
-<area shape="rect" id="Node000004" href="$iupdate_8h.html" title=" " alt="" coords="144,240,227,265"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="320,194,225,237,223,232,317,190"/>
-<area shape="rect" id="Node000007" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="251,240,437,265"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="347,192,347,226,341,226,341,192"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="461,240,563,265"/>
-<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="372,190,473,232,471,237,370,194"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="5,313,120,339"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="167,268,96,309,93,304,164,263"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="145,313,242,339"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="189,265,193,300,188,300,184,266"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="281,313,391,339"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="345,266,341,300,336,300,340,265"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="415,313,489,339"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="363,263,424,303,421,308,360,268"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="228,5,454,50"/>
+<area shape="rect" id="Node000002" href="$imessage_8h.html" title=" " alt="" coords="293,98,389,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="342,48,344,83,339,81,340,53"/>
+<area shape="rect" id="Node000003" href="$ijsonbasedupdate_8h.html" title=" " alt="" coords="246,174,436,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="343,124,344,159,339,157,340,128"/>
+<area shape="rect" id="Node000004" href="$iupdate_8h.html" title=" " alt="" coords="143,249,225,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="311,203,227,245,224,240,315,201"/>
+<area shape="rect" id="Node000007" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="249,249,433,277"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="343,200,343,235,339,232,340,204"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="458,249,558,277"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="371,199,467,242,462,243,371,205"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,325,120,353"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="165,277,98,319,96,314,160,278"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="144,325,240,353"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="187,276,191,310,186,308,184,280"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="279,325,387,353"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="342,276,338,311,334,308,338,279"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="411,325,484,353"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="361,275,419,316,414,316,359,280"/>
 </map>

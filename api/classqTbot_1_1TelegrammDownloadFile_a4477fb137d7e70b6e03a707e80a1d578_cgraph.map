@@ -1,13 +1,13 @@
 <map id="qTbot::TelegrammDownloadFile::TelegrammDownloadFile" name="qTbot::TelegrammDownloadFile::TelegrammDownloadFile">
-<area shape="rect" id="Node000001" title="TelegrammDownloadFile prepares the download file request." alt="" coords="5,73,220,113"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramSingleRquest.html#ac20a79b810199203e5da347be995f494" title="TelegramSingleRquest This is the main constructor of the single requests." alt="" coords="268,73,480,113"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,90,254,90,254,95,220,95"/>
-<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html#a756b985aa5a500975ecb2648e601674b" title="args This method returns the the current list of arguments" alt="" coords="551,5,711,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="431,70,527,39,558,31,559,36,529,45,433,75"/>
-<area shape="rect" id="Node000004" href="$classqTbot_1_1iRequest.html#a88de282a9fb2a14603336b6b8452546f" title="request Returns the current request command." alt="" coords="540,55,721,80"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="480,80,526,75,527,80,480,85"/>
-<area shape="rect" id="Node000005" href="$classqTbot_1_1iRequest.html#aafc8cea4b8cb7c1cca13e99d2effbc29" title="setArgs For some requests the list of arguments is possible to build only after the constructor." alt="" coords="540,104,721,129"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="480,100,527,104,526,110,480,105"/>
-<area shape="rect" id="Node000006" href="$classqTbot_1_1iRequest.html#a6236f99cffafa43d402518d21d767b2f" title="setRequest sets a custom request command" alt="" coords="528,153,733,179"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="437,110,529,138,564,147,562,153,527,143,436,115"/>
+<area shape="rect" id="Node000001" title="TelegrammDownloadFile prepares the download file request." alt="" coords="5,76,219,120"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramSingleRquest.html#ac20a79b810199203e5da347be995f494" title="TelegramSingleRquest This is the main constructor of the single requests." alt="" coords="267,76,478,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,95,254,97,249,98,220,100"/>
+<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html#a756b985aa5a500975ecb2648e601674b" title="args This method returns the the current list of arguments" alt="" coords="548,5,708,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="437,72,525,43,552,38,558,37,527,48,438,77"/>
+<area shape="rect" id="Node000004" href="$classqTbot_1_1iRequest.html#a88de282a9fb2a14603336b6b8452546f" title="request Returns the current request command." alt="" coords="538,57,718,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="478,84,525,82,520,83,479,89"/>
+<area shape="rect" id="Node000005" href="$classqTbot_1_1iRequest.html#aafc8cea4b8cb7c1cca13e99d2effbc29" title="setArgs For some requests the list of arguments is possible to build only after the constructor." alt="" coords="538,109,718,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="478,106,525,113,520,113,479,111"/>
+<area shape="rect" id="Node000006" href="$classqTbot_1_1iRequest.html#a6236f99cffafa43d402518d21d767b2f" title="setRequest sets a custom request command" alt="" coords="526,161,730,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="440,118,527,146,558,157,552,157,525,151,439,123"/>
 </map>

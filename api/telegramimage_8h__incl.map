@@ -1,11 +1,11 @@
 <map id="src/qTbot/src/public/qTbot/messages/telegramimage.h" name="src/qTbot/src/public/qTbot/messages/telegramimage.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,255,45"/>
-<area shape="rect" id="Node000002" href="$telegramfile_8h.html" title=" " alt="" coords="73,93,187,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,46,133,79,127,79,127,46"/>
-<area shape="rect" id="Node000003" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="37,167,223,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,119,133,153,127,153,127,119"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="18,240,127,265"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,194,93,231,89,227,118,191"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="151,240,226,265"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="142,191,173,228,169,231,138,194"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,254,50"/>
+<area shape="rect" id="Node000002" href="$telegramfile_8h.html" title=" " alt="" coords="73,98,186,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,48,132,83,127,82,129,53"/>
+<area shape="rect" id="Node000003" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="37,174,222,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="131,124,132,159,127,157,128,129"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="18,249,126,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="122,201,93,239,90,235,117,203"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="150,249,224,277"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="141,199,170,237,165,237,139,204"/>
 </map>

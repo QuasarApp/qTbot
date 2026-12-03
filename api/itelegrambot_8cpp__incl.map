@@ -1,135 +1,135 @@
 <map id="src/qTbot/src/public/qTbot/itelegrambot.cpp" name="src/qTbot/src/public/qTbot/itelegrambot.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="1753,5,1931,45"/>
-<area shape="rect" id="Node000002" href="$itelegrambot_8h.html" title=" " alt="" coords="380,93,499,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1752,31,1229,49,877,68,520,96,513,97,512,91,519,91,877,62,1229,43,1752,26"/>
-<area shape="rect" id="Node000015" title=" " alt="" coords="980,240,1104,265"/>
-<area shape="poly" id="edge69_Node000001_Node000015" title=" " alt="" coords="1753,31,1488,39,1156,52,866,71,771,83,743,89,729,95,725,106,730,117,752,140,777,149,807,154,842,164,898,190,1001,232,999,237,896,194,840,169,805,159,776,154,749,145,725,120,719,106,725,91,741,84,770,78,866,66,1156,47,1488,34,1753,26"/>
-<area shape="rect" id="Node000017" title=" " alt="" coords="731,240,854,265"/>
-<area shape="poly" id="edge70_Node000001_Node000017" title=" " alt="" coords="1752,32,1489,40,1152,53,845,72,734,83,669,96,634,108,607,120,585,138,566,168,561,180,565,190,584,200,623,212,721,235,720,240,621,217,582,205,561,194,556,180,561,165,581,135,604,116,632,103,668,91,733,78,844,67,1152,48,1489,34,1752,26"/>
-<area shape="rect" id="Node000022" href="$telegramupdateanswer_8h.html" title=" " alt="" coords="2772,167,3067,192"/>
-<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="1932,25,2249,30,2662,42,2860,51,3028,62,3149,75,3186,83,3205,91,3218,110,3219,127,3211,140,3194,151,3144,167,3081,176,3080,170,3143,161,3192,147,3207,137,3214,125,3213,112,3202,95,3184,88,3148,80,3028,67,2860,56,2662,47,2249,36,1932,30"/>
-<area shape="rect" id="Node000026" title=" " alt="" coords="2553,387,2654,412"/>
-<area shape="poly" id="edge73_Node000001_Node000026" title=" " alt="" coords="1932,25,2105,33,2206,42,2305,56,2395,75,2470,101,2498,117,2520,135,2534,155,2539,178,2539,254,2544,288,2556,321,2588,374,2583,377,2551,323,2539,289,2534,254,2534,178,2529,157,2516,138,2495,121,2467,106,2394,80,2304,61,2205,47,2105,38,1931,30"/>
-<area shape="rect" id="Node000027" href="$telegrammdownloadfile_8h.html" title=" " alt="" coords="5,167,255,192"/>
-<area shape="poly" id="edge30_Node000001_Node000027" title=" " alt="" coords="1752,30,1457,34,1056,44,658,64,493,78,368,96,312,110,258,127,168,163,166,159,256,122,311,105,367,91,492,73,657,59,1056,39,1457,28,1752,25"/>
-<area shape="rect" id="Node000029" title=" " alt="" coords="887,93,946,119"/>
-<area shape="poly" id="edge35_Node000001_Node000029" title=" " alt="" coords="1752,31,1604,35,1408,46,1187,66,960,96,959,91,1186,61,1408,41,1604,30,1752,25"/>
-<area shape="rect" id="Node000030" href="$telegramsendcontact_8h.html" title=" " alt="" coords="2178,240,2410,265"/>
-<area shape="poly" id="edge36_Node000001_Node000030" title=" " alt="" coords="1932,29,2059,38,2198,51,2316,68,2356,79,2379,91,2389,109,2391,128,2387,148,2378,168,2351,204,2321,233,2317,229,2347,200,2373,165,2382,146,2386,128,2384,111,2375,95,2354,84,2315,74,2197,56,2058,43,1932,34"/>
-<area shape="rect" id="Node000031" href="$telegramsenddocument_8h.html" title=" " alt="" coords="1244,93,1493,119"/>
-<area shape="poly" id="edge39_Node000001_Node000031" title=" " alt="" coords="1753,44,1452,94,1451,88,1752,39"/>
-<area shape="rect" id="Node000034" href="$httpexception_8h.html" title=" " alt="" coords="739,93,863,119"/>
-<area shape="poly" id="edge44_Node000001_Node000034" title=" " alt="" coords="1753,33,1376,54,1130,72,877,96,876,91,1129,67,1375,49,1752,28"/>
-<area shape="rect" id="Node000036" href="$internalexception_8h.html" title=" " alt="" coords="971,93,1119,119"/>
-<area shape="poly" id="edge47_Node000001_Node000036" title=" " alt="" coords="1753,37,1138,96,1133,97,1132,91,1138,91,1752,32"/>
-<area shape="rect" id="Node000037" title=" " alt="" coords="1518,93,1707,119"/>
-<area shape="poly" id="edge50_Node000001_Node000037" title=" " alt="" coords="1788,48,1660,91,1658,86,1786,43"/>
-<area shape="rect" id="Node000038" href="$telegramgetfile_8h.html" title=" " alt="" coords="1125,167,1319,192"/>
-<area shape="poly" id="edge51_Node000001_Node000038" title=" " alt="" coords="1752,32,1605,40,1438,52,1296,71,1248,82,1223,95,1215,108,1213,123,1216,153,1211,154,1207,122,1210,106,1219,91,1246,77,1295,65,1438,47,1605,34,1752,27"/>
-<area shape="rect" id="Node000039" href="$telegramgetme_8h.html" title=" " alt="" coords="1343,167,1538,192"/>
-<area shape="poly" id="edge53_Node000001_Node000039" title=" " alt="" coords="1753,33,1608,40,1445,53,1306,71,1259,82,1235,95,1230,106,1235,117,1252,130,1281,143,1354,161,1353,167,1279,148,1250,135,1231,120,1225,106,1231,92,1257,77,1305,66,1445,47,1608,35,1752,27"/>
-<area shape="rect" id="Node000040" href="$telegramsendmsg_8h.html" title=" " alt="" coords="1681,240,1893,265"/>
-<area shape="poly" id="edge55_Node000001_Node000040" title=" " alt="" coords="1932,23,2041,25,2160,35,2217,44,2266,56,2306,71,2333,92,2338,105,2334,120,2323,146,2310,165,2293,180,2268,194,2224,203,2133,216,1908,241,1907,236,2132,210,2223,198,2266,190,2290,176,2306,161,2318,143,2329,118,2333,105,2329,95,2303,76,2265,61,2216,49,2160,40,2040,31,1932,28"/>
-<area shape="rect" id="Node000041" href="$telegramdeletemessage_8h.html" title=" " alt="" coords="575,167,829,192"/>
-<area shape="poly" id="edge58_Node000001_Node000041" title=" " alt="" coords="1752,31,1478,38,1131,51,828,70,728,82,698,89,684,95,677,108,677,123,689,154,684,156,672,124,672,107,680,91,696,84,727,77,827,65,1131,46,1478,33,1752,26"/>
-<area shape="rect" id="Node000042" href="$telegrameditmessage_8h.html" title=" " alt="" coords="2018,167,2255,192"/>
-<area shape="poly" id="edge60_Node000001_Node000042" title=" " alt="" coords="1932,23,2035,27,2148,37,2201,46,2248,57,2285,72,2311,92,2319,105,2319,118,2313,130,2302,139,2269,155,2228,166,2226,161,2267,150,2299,135,2309,126,2314,117,2314,107,2307,95,2282,77,2246,62,2200,51,2148,42,2035,32,1932,29"/>
-<area shape="rect" id="Node000043" href="$telegramsendlocation_8h.html" title=" " alt="" coords="1917,240,2153,265"/>
-<area shape="poly" id="edge62_Node000001_Node000043" title=" " alt="" coords="1932,29,2052,39,2184,52,2294,69,2332,80,2353,91,2364,107,2370,121,2370,135,2366,148,2346,171,2314,190,2274,207,2228,221,2134,240,2133,235,2226,215,2272,202,2312,186,2343,167,2361,146,2365,134,2364,122,2359,109,2350,95,2330,85,2293,75,2183,57,2052,44,1931,35"/>
-<area shape="rect" id="Node000044" href="$telegramsendphoto_8h.html" title=" " alt="" coords="1731,93,1953,119"/>
-<area shape="poly" id="edge65_Node000001_Node000044" title=" " alt="" coords="1845,46,1845,79,1839,79,1839,46"/>
-<area shape="rect" id="Node000045" href="$telegrameditmessagereplymarkup_8h.html" title=" " alt="" coords="1977,93,2296,119"/>
-<area shape="poly" id="edge67_Node000001_Node000045" title=" " alt="" coords="1913,43,2081,87,2079,92,1912,48"/>
-<area shape="rect" id="Node000046" title=" " alt="" coords="2846,93,2921,119"/>
-<area shape="poly" id="edge71_Node000001_Node000046" title=" " alt="" coords="1932,25,2098,30,2320,40,2573,60,2833,90,2832,96,2573,65,2320,46,2097,35,1932,30"/>
-<area shape="rect" id="Node000047" title=" " alt="" coords="2945,93,3040,119"/>
-<area shape="poly" id="edge72_Node000001_Node000047" title=" " alt="" coords="1931,26,2112,31,2359,42,2641,62,2932,91,2931,96,2641,67,2358,48,2112,36,1931,31"/>
-<area shape="rect" id="Node000048" title=" " alt="" coords="3064,93,3191,119"/>
-<area shape="poly" id="edge74_Node000001_Node000048" title=" " alt="" coords="1932,26,2406,44,2724,63,3050,91,3050,96,2723,68,2405,49,1931,31"/>
-<area shape="rect" id="Node000049" href="$telegramfile_8h.html" title=" " alt="" coords="3147,313,3371,339"/>
-<area shape="poly" id="edge75_Node000001_Node000049" title=" " alt="" coords="1932,25,2253,31,2674,43,3047,63,3171,75,3209,83,3229,91,3248,114,3261,140,3270,169,3274,198,3274,255,3267,300,3262,300,3268,255,3269,199,3264,170,3256,142,3244,117,3226,95,3207,88,3170,81,3047,68,2673,48,2253,36,1931,31"/>
-<area shape="rect" id="Node000050" href="$telegramupdate_8h.html" title=" " alt="" coords="2573,93,2823,119"/>
-<area shape="poly" id="edge77_Node000001_Node000050" title=" " alt="" coords="1932,32,2560,89,2560,95,1931,37"/>
-<area shape="rect" id="Node000003" href="$ibot_8h.html" title=" " alt="" coords="341,167,399,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,121,393,159,389,155,426,117"/>
-<area shape="rect" id="Node000016" title=" " alt="" coords="633,240,707,265"/>
-<area shape="poly" id="edge22_Node000002_Node000016" title=" " alt="" coords="443,118,450,154,458,173,470,190,490,199,528,212,620,236,618,241,526,217,488,204,467,194,453,176,445,156,437,119"/>
-<area shape="rect" id="Node000019" href="$telegramargs_8h.html" title=" " alt="" coords="1634,313,1797,339"/>
-<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="454,117,500,154,531,173,564,190,608,205,646,214,712,222,780,226,867,237,918,251,969,263,1248,288,1620,315,1620,321,1248,293,968,268,917,256,865,243,780,231,712,227,645,220,606,210,562,194,529,178,497,158,450,121"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="125,460,239,485"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="341,187,186,211,112,226,87,234,75,242,61,263,54,284,53,303,58,323,79,365,109,410,129,433,151,450,148,455,125,436,105,414,75,367,53,325,48,304,49,283,56,261,71,238,85,230,111,221,185,205,340,182"/>
-<area shape="rect" id="Node000005" href="$iupdate_8h.html" title=" " alt="" coords="120,387,244,412"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="341,187,194,211,125,227,101,235,89,242,81,259,79,276,84,295,95,313,124,348,157,376,153,380,120,352,90,316,80,297,74,277,75,257,85,238,99,230,123,222,193,206,340,182"/>
-<area shape="rect" id="Node000007" href="$irequest_8h.html" title=" " alt="" coords="430,387,558,412"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="341,188,199,212,132,227,110,235,99,242,94,253,99,264,129,298,166,326,206,348,250,365,338,386,417,395,416,400,337,391,248,370,204,353,163,330,126,302,94,267,89,253,95,238,108,230,131,222,198,207,340,182"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="565,460,625,485"/>
-<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="400,183,495,204,541,219,571,238,587,263,598,290,609,347,609,403,603,446,598,446,603,402,604,348,593,291,582,265,567,242,539,224,494,209,399,188"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="109,240,175,265"/>
-<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="341,192,188,240,187,235,340,187"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="199,240,253,265"/>
-<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="348,194,263,236,261,231,346,190"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="277,240,357,265"/>
-<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="363,194,336,231,331,228,359,191"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="381,240,452,265"/>
-<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="380,191,404,227,399,230,375,194"/>
-<area shape="poly" id="edge14_Node000003_Node000015" title=" " alt="" coords="400,181,967,241,966,246,399,186"/>
-<area shape="poly" id="edge15_Node000003_Node000016" title=" " alt="" coords="400,185,419,189,619,237,618,242,417,195,399,190"/>
-<area shape="poly" id="edge16_Node000003_Node000017" title=" " alt="" coords="400,183,718,236,717,241,399,188"/>
-<area shape="rect" id="Node000018" title=" " alt="" coords="476,240,557,265"/>
-<area shape="poly" id="edge17_Node000003_Node000018" title=" " alt="" coords="395,190,482,232,479,236,392,194"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="185,412,185,446,179,446,179,412"/>
-<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="444,415,246,460,245,454,443,409"/>
-<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="512,410,569,450,566,454,509,414"/>
-<area shape="poly" id="edge21_Node000019_Node000007" title=" " alt="" coords="1634,335,1530,341,572,396,572,391,1530,336,1634,330"/>
-<area shape="rect" id="Node000020" title=" " alt="" coords="1623,387,1701,412"/>
-<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="1709,341,1681,377,1677,374,1704,337"/>
-<area shape="rect" id="Node000021" title=" " alt="" coords="2267,460,2342,485"/>
-<area shape="poly" id="edge20_Node000019_Node000021" title=" " alt="" coords="1763,336,2255,456,2253,462,1761,341"/>
-<area shape="rect" id="Node000023" href="$ijsonbasedupdate_8h.html" title=" " alt="" coords="2607,313,2797,339"/>
-<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="2903,194,2732,308,2729,303,2900,190"/>
-<area shape="poly" id="edge25_Node000023_Node000005" title=" " alt="" coords="2606,332,1713,351,1074,368,418,389,258,397,258,391,418,384,1074,363,1712,346,2606,326"/>
-<area shape="rect" id="Node000024" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="2784,387,2969,412"/>
-<area shape="poly" id="edge26_Node000023_Node000024" title=" " alt="" coords="2731,336,2836,379,2834,384,2729,341"/>
-<area shape="poly" id="edge29_Node000023_Node000026" title=" " alt="" coords="2688,341,2632,381,2629,376,2685,337"/>
-<area shape="poly" id="edge28_Node000024_Node000021" title=" " alt="" coords="2785,415,2356,468,2355,462,2784,409"/>
-<area shape="rect" id="Node000025" title=" " alt="" coords="2822,460,2931,485"/>
-<area shape="poly" id="edge27_Node000024_Node000025" title=" " alt="" coords="2879,412,2879,446,2874,446,2874,412"/>
-<area shape="rect" id="Node000028" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="1345,313,1518,339"/>
-<area shape="poly" id="edge31_Node000027_Node000028" title=" " alt="" coords="121,194,108,210,97,228,92,247,99,263,115,271,150,278,265,290,426,300,616,308,1016,317,1331,321,1331,327,1016,323,616,313,426,305,265,296,149,283,113,276,95,267,87,248,92,226,103,206,117,190"/>
-<area shape="poly" id="edge32_Node000028_Node000007" title=" " alt="" coords="1345,337,572,395,572,389,1344,331"/>
-<area shape="poly" id="edge34_Node000028_Node000008" title=" " alt="" coords="1366,341,639,466,638,461,1365,336"/>
-<area shape="poly" id="edge33_Node000028_Node000020" title=" " alt="" coords="1469,336,1613,380,1611,385,1468,341"/>
-<area shape="poly" id="edge37_Node000030_Node000019" title=" " alt="" coords="2201,268,1811,316,1810,310,2201,263"/>
-<area shape="poly" id="edge38_Node000030_Node000028" title=" " alt="" coords="2178,267,2166,268,1532,319,1532,314,2166,263,2178,262"/>
-<area shape="rect" id="Node000032" href="$telegramsendfile_8h.html" title=" " alt="" coords="1562,167,1706,192"/>
-<area shape="poly" id="edge40_Node000031_Node000032" title=" " alt="" coords="1412,116,1578,160,1577,166,1411,121"/>
-<area shape="poly" id="edge43_Node000032_Node000019" title=" " alt="" coords="1640,191,1653,225,1672,264,1698,301,1694,304,1668,267,1648,227,1635,193"/>
-<area shape="poly" id="edge42_Node000032_Node000028" title=" " alt="" coords="1602,195,1557,214,1510,242,1477,273,1450,304,1446,300,1473,269,1507,238,1555,210,1600,190"/>
-<area shape="rect" id="Node000033" title=" " alt="" coords="1520,240,1607,265"/>
-<area shape="poly" id="edge41_Node000032_Node000033" title=" " alt="" coords="1624,194,1586,232,1582,228,1620,190"/>
-<area shape="poly" id="edge46_Node000034_Node000015" title=" " alt="" coords="821,117,943,190,1012,231,1009,235,941,194,818,121"/>
-<area shape="rect" id="Node000035" title=" " alt="" coords="954,167,1050,192"/>
-<area shape="poly" id="edge45_Node000034_Node000035" title=" " alt="" coords="834,116,957,159,956,165,832,121"/>
-<area shape="poly" id="edge49_Node000036_Node000015" title=" " alt="" coords="1052,118,1063,151,1065,172,1065,192,1055,228,1050,227,1059,192,1060,172,1057,152,1047,120"/>
-<area shape="poly" id="edge48_Node000036_Node000035" title=" " alt="" coords="1040,120,1018,156,1014,154,1035,118"/>
-<area shape="poly" id="edge52_Node000038_Node000028" title=" " alt="" coords="1240,190,1405,303,1402,307,1237,194"/>
-<area shape="poly" id="edge54_Node000039_Node000028" title=" " alt="" coords="1443,193,1436,300,1430,299,1437,192"/>
-<area shape="poly" id="edge56_Node000040_Node000019" title=" " alt="" coords="1777,268,1739,306,1735,302,1774,264"/>
-<area shape="poly" id="edge57_Node000040_Node000028" title=" " alt="" coords="1731,268,1503,313,1502,308,1730,263"/>
-<area shape="poly" id="edge59_Node000041_Node000028" title=" " alt="" coords="733,190,836,226,969,263,1064,281,1161,296,1331,314,1331,320,1160,301,1064,286,968,268,835,231,731,195"/>
-<area shape="poly" id="edge61_Node000042_Node000040" title=" " alt="" coords="2081,195,1858,240,1856,235,2080,189"/>
-<area shape="poly" id="edge63_Node000043_Node000019" title=" " alt="" coords="1984,268,1781,313,1780,308,1983,263"/>
-<area shape="poly" id="edge64_Node000043_Node000028" title=" " alt="" coords="1939,268,1532,316,1531,310,1938,263"/>
-<area shape="poly" id="edge66_Node000044_Node000032" title=" " alt="" coords="1809,121,1682,165,1680,160,1808,116"/>
-<area shape="poly" id="edge68_Node000045_Node000042" title=" " alt="" coords="2139,119,2139,153,2134,153,2134,119"/>
-<area shape="poly" id="edge76_Node000049_Node000024" title=" " alt="" coords="3198,341,2953,387,2952,381,3197,336"/>
-<area shape="poly" id="edge78_Node000050_Node000023" title=" " alt="" coords="2703,119,2711,166,2712,239,2708,300,2702,299,2707,239,2706,167,2698,120"/>
-<area shape="rect" id="Node000051" href="$telegraminlinekeyboardcallback_8h.html" title=" " alt="" coords="2861,313,3103,339"/>
-<area shape="poly" id="edge79_Node000050_Node000051" title=" " alt="" coords="2823,116,2984,137,3048,150,3069,157,3081,165,3092,183,3093,203,3088,223,3077,242,3045,278,3012,307,3008,303,3042,274,3072,239,3083,221,3088,203,3087,185,3077,169,3067,162,3046,155,2984,142,2823,121"/>
-<area shape="rect" id="Node000052" href="$telegrammsg_8h.html" title=" " alt="" coords="2575,167,2696,192"/>
-<area shape="poly" id="edge81_Node000050_Node000052" title=" " alt="" coords="2690,121,2657,158,2653,154,2686,117"/>
-<area shape="poly" id="edge80_Node000051_Node000024" title=" " alt="" coords="2967,341,2906,381,2904,377,2964,336"/>
-<area shape="rect" id="Node000053" href="$imessage_8h.html" title=" " alt="" coords="2593,240,2691,265"/>
-<area shape="poly" id="edge82_Node000052_Node000053" title=" " alt="" coords="2639,192,2642,226,2637,227,2634,193"/>
-<area shape="poly" id="edge83_Node000053_Node000023" title=" " alt="" coords="2654,264,2686,301,2681,305,2650,267"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1744,5,1921,50"/>
+<area shape="rect" id="Node000002" href="$itelegrambot_8h.html" title=" " alt="" coords="375,98,492,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1741,31,1526,39,1222,51,870,70,514,101,509,101,507,96,513,95,870,65,1221,45,1526,33,1746,30"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="972,249,1095,277"/>
+<area shape="poly" id="edge69_Node000001_Node000015" title=" " alt="" coords="1740,32,1480,42,1150,56,862,76,768,87,739,94,726,100,721,111,726,124,748,147,773,155,802,160,836,171,889,199,988,243,983,243,887,204,834,176,801,165,772,160,746,151,722,127,716,111,722,96,738,89,767,82,862,70,1150,51,1480,37,1746,31"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="724,249,847,277"/>
+<area shape="poly" id="edge70_Node000001_Node000017" title=" " alt="" coords="1740,29,1502,31,1190,39,1031,48,885,60,760,78,666,101,630,113,602,126,580,144,560,175,555,188,560,200,578,209,614,221,712,246,707,247,613,226,575,214,555,203,550,188,555,172,576,141,599,121,628,108,665,95,759,72,884,55,1031,42,1190,34,1502,26,1746,28"/>
+<area shape="rect" id="Node000022" href="$telegramupdateanswer_8h.html" title=" " alt="" coords="2756,174,3050,201"/>
+<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="1921,28,2237,34,2648,46,2845,55,3012,66,3132,79,3170,87,3189,96,3202,115,3203,131,3195,145,3178,157,3128,173,3065,182,3065,177,3127,167,3176,152,3191,142,3198,130,3197,117,3185,100,3168,92,3132,85,3012,71,2845,60,2648,51,2237,39,1922,33"/>
+<area shape="rect" id="Node000026" title=" " alt="" coords="2541,401,2641,428"/>
+<area shape="poly" id="edge73_Node000001_Node000026" title=" " alt="" coords="1921,28,2094,38,2194,48,2293,62,2383,82,2457,109,2486,125,2508,143,2522,163,2527,186,2527,264,2531,299,2543,332,2574,389,2569,387,2538,334,2526,300,2522,265,2522,186,2517,165,2504,146,2483,129,2455,114,2382,87,2292,67,2194,53,2094,43,1921,33"/>
+<area shape="rect" id="Node000027" href="$telegrammdownloadfile_8h.html" title=" " alt="" coords="5,174,254,201"/>
+<area shape="poly" id="edge30_Node000001_Node000027" title=" " alt="" coords="1741,30,1449,36,1050,47,652,67,488,82,363,101,310,114,258,132,171,169,168,165,256,127,308,109,362,95,487,77,652,62,1049,41,1449,31,1746,29"/>
+<area shape="rect" id="Node000029" title=" " alt="" coords="884,98,941,126"/>
+<area shape="poly" id="edge35_Node000001_Node000029" title=" " alt="" coords="1741,30,1596,37,1401,47,1181,68,1068,82,957,101,955,95,1068,77,1181,62,1401,42,1595,31,1746,29"/>
+<area shape="rect" id="Node000030" href="$telegramsendcontact_8h.html" title=" " alt="" coords="2167,249,2398,277"/>
+<area shape="poly" id="edge36_Node000001_Node000030" title=" " alt="" coords="1921,32,2047,41,2186,55,2304,73,2344,84,2366,96,2377,114,2379,133,2376,153,2367,173,2341,210,2311,241,2308,236,2337,207,2362,171,2371,152,2374,133,2372,116,2362,100,2342,89,2302,78,2185,60,2047,46,1921,37"/>
+<area shape="rect" id="Node000031" href="$telegramsenddocument_8h.html" title=" " alt="" coords="1237,98,1486,126"/>
+<area shape="poly" id="edge39_Node000001_Node000031" title=" " alt="" coords="1740,45,1453,97,1451,92,1746,44"/>
+<area shape="rect" id="Node000034" href="$httpexception_8h.html" title=" " alt="" coords="736,98,859,126"/>
+<area shape="poly" id="edge44_Node000001_Node000034" title=" " alt="" coords="1741,33,1370,56,1126,75,875,100,874,95,1125,70,1369,51,1746,32"/>
+<area shape="rect" id="Node000036" href="$internalexception_8h.html" title=" " alt="" coords="965,98,1112,126"/>
+<area shape="poly" id="edge47_Node000001_Node000036" title=" " alt="" coords="1740,37,1470,65,1131,101,1129,101,1128,96,1131,95,1469,59,1746,36"/>
+<area shape="rect" id="Node000037" title=" " alt="" coords="1510,98,1698,126"/>
+<area shape="poly" id="edge50_Node000001_Node000037" title=" " alt="" coords="1774,50,1656,95,1654,90,1769,51"/>
+<area shape="rect" id="Node000038" href="$telegramgetfile_8h.html" title=" " alt="" coords="1120,174,1313,201"/>
+<area shape="poly" id="edge51_Node000001_Node000038" title=" " alt="" coords="1741,33,1597,43,1432,56,1290,75,1242,87,1217,100,1209,113,1206,127,1209,160,1205,158,1201,127,1204,111,1213,96,1240,82,1289,70,1431,51,1597,38,1746,32"/>
+<area shape="rect" id="Node000039" href="$telegramgetme_8h.html" title=" " alt="" coords="1336,174,1531,201"/>
+<area shape="poly" id="edge53_Node000001_Node000039" title=" " alt="" coords="1740,33,1600,43,1437,57,1299,75,1252,87,1227,100,1222,112,1228,124,1244,137,1270,149,1341,170,1336,170,1269,154,1241,141,1223,127,1217,112,1224,96,1250,82,1298,70,1437,51,1599,38,1746,32"/>
+<area shape="rect" id="Node000040" href="$telegramsendmsg_8h.html" title=" " alt="" coords="1672,249,1883,277"/>
+<area shape="poly" id="edge55_Node000001_Node000040" title=" " alt="" coords="1921,26,2029,29,2149,39,2205,48,2254,60,2294,76,2321,96,2326,111,2321,127,2311,153,2298,173,2282,189,2257,204,2213,213,2123,225,1899,251,1899,246,2123,220,2213,208,2255,199,2278,184,2294,169,2306,151,2316,125,2321,111,2317,100,2291,81,2252,65,2203,53,2148,44,2029,34,1921,31"/>
+<area shape="rect" id="Node000041" href="$telegramdeletemessage_8h.html" title=" " alt="" coords="570,174,822,201"/>
+<area shape="poly" id="edge58_Node000001_Node000041" title=" " alt="" coords="1741,32,1471,41,1126,55,825,75,726,87,696,93,682,100,675,113,674,128,684,161,679,159,669,128,670,111,678,96,694,88,725,82,824,70,1126,50,1471,36,1746,31"/>
+<area shape="rect" id="Node000042" href="$telegrameditmessage_8h.html" title=" " alt="" coords="2007,174,2244,201"/>
+<area shape="poly" id="edge60_Node000001_Node000042" title=" " alt="" coords="1921,26,2025,30,2137,41,2189,50,2235,62,2273,77,2298,96,2306,110,2307,123,2302,134,2291,144,2260,160,2220,172,2219,167,2258,155,2288,140,2297,131,2302,122,2301,111,2294,100,2270,82,2234,67,2188,55,2136,46,2024,36,1922,32"/>
+<area shape="rect" id="Node000043" href="$telegramsendlocation_8h.html" title=" " alt="" coords="1908,249,2143,277"/>
+<area shape="poly" id="edge62_Node000001_Node000043" title=" " alt="" coords="1921,25,2034,27,2160,37,2219,46,2271,59,2313,75,2342,96,2351,111,2353,126,2349,141,2342,156,2320,183,2295,204,2267,217,2228,229,2134,249,2133,244,2227,224,2265,212,2292,199,2316,179,2337,153,2344,140,2347,126,2346,113,2338,100,2311,80,2270,64,2218,52,2159,43,2034,33,1921,30"/>
+<area shape="rect" id="Node000044" href="$telegramsendphoto_8h.html" title=" " alt="" coords="1722,98,1942,126"/>
+<area shape="poly" id="edge65_Node000001_Node000044" title=" " alt="" coords="1834,48,1834,84,1830,81,1830,52"/>
+<area shape="rect" id="Node000045" href="$telegrameditmessagereplymarkup_8h.html" title=" " alt="" coords="1966,98,2285,126"/>
+<area shape="poly" id="edge67_Node000001_Node000045" title=" " alt="" coords="1910,48,2067,93,2061,93,1910,53"/>
+<area shape="rect" id="Node000046" title=" " alt="" coords="2834,98,2908,126"/>
+<area shape="poly" id="edge71_Node000001_Node000046" title=" " alt="" coords="1921,27,2087,32,2308,42,2560,63,2821,98,2816,98,2560,68,2308,48,2086,37,1922,33"/>
+<area shape="rect" id="Node000047" title=" " alt="" coords="2932,98,3026,126"/>
+<area shape="poly" id="edge72_Node000001_Node000047" title=" " alt="" coords="1921,28,2102,32,2347,44,2628,64,2919,98,2914,98,2628,69,2347,49,2102,38,1922,33"/>
+<area shape="rect" id="Node000048" title=" " alt="" coords="3050,98,3175,126"/>
+<area shape="poly" id="edge74_Node000001_Node000048" title=" " alt="" coords="1921,28,2119,34,2393,46,2709,66,3037,98,3031,98,2709,71,2393,51,2119,39,1922,33"/>
+<area shape="rect" id="Node000049" href="$telegramfile_8h.html" title=" " alt="" coords="3127,325,3350,353"/>
+<area shape="poly" id="edge75_Node000001_Node000049" title=" " alt="" coords="1921,28,2242,34,2661,47,3033,67,3156,80,3194,87,3214,96,3233,119,3246,146,3254,175,3258,206,3256,264,3248,312,3244,308,3251,263,3252,206,3249,176,3241,148,3229,122,3211,100,3192,93,3155,85,3032,72,2661,52,2242,39,1922,33"/>
+<area shape="rect" id="Node000050" href="$telegramupdate_8h.html" title=" " alt="" coords="2561,98,2810,126"/>
+<area shape="poly" id="edge77_Node000001_Node000050" title=" " alt="" coords="1921,35,2548,97,2543,98,1921,40"/>
+<area shape="rect" id="Node000003" href="$ibot_8h.html" title=" " alt="" coords="335,174,393,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="423,124,389,164,385,160,419,128"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="628,249,701,277"/>
+<area shape="poly" id="edge22_Node000002_Node000016" title=" " alt="" coords="435,123,444,162,452,182,465,199,484,209,521,221,615,248,610,249,520,226,482,214,461,203,447,185,439,164,433,128"/>
+<area shape="rect" id="Node000019" href="$telegramargs_8h.html" title=" " alt="" coords="1625,325,1786,353"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="447,123,495,162,526,182,559,199,602,214,639,224,706,231,774,234,859,247,910,261,961,274,1238,300,1612,330,1606,331,1238,306,960,280,909,266,858,252,773,240,705,237,638,229,600,220,556,204,523,187,492,166,447,129"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="123,476,237,504"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="333,195,183,220,111,236,86,244,74,251,60,273,52,295,52,315,56,336,78,379,109,427,127,448,148,467,143,467,123,452,105,430,73,382,51,338,46,316,47,294,55,271,70,247,84,239,109,231,182,215,336,191"/>
+<area shape="rect" id="Node000005" href="$iupdate_8h.html" title=" " alt="" coords="118,401,242,428"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="333,195,192,221,124,236,102,244,90,251,81,268,80,286,84,305,93,323,122,359,154,390,149,391,118,363,89,326,79,306,74,286,76,266,86,248,99,239,123,231,191,215,336,191"/>
+<area shape="rect" id="Node000007" href="$irequest_8h.html" title=" " alt="" coords="424,401,552,428"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="333,195,198,221,133,237,112,244,101,251,96,263,101,276,130,309,166,337,205,359,247,376,333,398,412,411,407,411,331,404,245,381,203,363,163,341,127,313,97,278,91,263,97,248,109,240,132,232,197,216,337,192"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="560,476,619,504"/>
+<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="393,191,490,212,537,228,566,247,583,273,594,301,605,360,604,416,597,463,593,459,599,416,599,360,589,302,578,275,562,251,534,233,489,217,394,196"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="111,249,175,277"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="333,201,191,249,188,244,337,197"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="199,249,252,277"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="337,204,265,244,262,240,341,200"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="275,249,354,277"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="357,200,334,238,330,235,354,204"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="379,249,448,277"/>
+<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="374,199,399,237,394,236,372,204"/>
+<area shape="poly" id="edge14_Node000003_Node000015" title=" " alt="" coords="394,189,958,251,955,256,394,195"/>
+<area shape="poly" id="edge15_Node000003_Node000016" title=" " alt="" coords="393,194,413,199,615,249,610,251,412,204,394,199"/>
+<area shape="poly" id="edge16_Node000003_Node000017" title=" " alt="" coords="394,191,711,247,707,250,394,197"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="472,249,552,277"/>
+<area shape="poly" id="edge17_Node000003_Node000018" title=" " alt="" coords="391,199,475,242,470,243,391,205"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="182,427,182,462,178,459,178,431"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="435,429,251,475,250,470,430,429"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="507,426,562,468,557,467,505,431"/>
+<area shape="poly" id="edge21_Node000019_Node000007" title=" " alt="" coords="1622,346,1523,355,568,411,567,406,1523,350,1627,346"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="1600,401,1678,428"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="1696,352,1662,392,1660,387,1691,354"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="2430,476,2504,504"/>
+<area shape="poly" id="edge20_Node000019_Node000021" title=" " alt="" coords="1773,351,2418,479,2412,479,1772,356"/>
+<area shape="rect" id="Node000023" href="$ijsonbasedupdate_8h.html" title=" " alt="" coords="2579,325,2768,353"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="2885,201,2707,319,2705,314,2880,203"/>
+<area shape="poly" id="edge25_Node000023_Node000005" title=" " alt="" coords="2576,342,1694,363,1061,381,412,403,257,411,257,406,412,398,1061,375,1694,358,2581,342"/>
+<area shape="rect" id="Node000024" href="$ijsonbasedobject_8h.html" title=" " alt="" coords="2799,401,2983,428"/>
+<area shape="poly" id="edge26_Node000023_Node000024" title=" " alt="" coords="2713,351,2840,396,2835,395,2712,356"/>
+<area shape="poly" id="edge29_Node000023_Node000026" title=" " alt="" coords="2661,352,2618,393,2616,388,2656,354"/>
+<area shape="poly" id="edge28_Node000024_Node000021" title=" " alt="" coords="2817,429,2519,483,2519,477,2812,429"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="2837,476,2945,504"/>
+<area shape="poly" id="edge27_Node000024_Node000025" title=" " alt="" coords="2893,427,2893,462,2889,459,2889,431"/>
+<area shape="rect" id="Node000028" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="1338,325,1510,353"/>
+<area shape="poly" id="edge31_Node000027_Node000028" title=" " alt="" coords="116,204,108,220,97,240,94,259,101,275,117,282,151,289,265,302,425,312,613,320,1009,330,1325,336,1319,337,1009,335,612,325,424,317,265,307,151,295,115,287,97,279,88,259,92,238,103,217,119,200"/>
+<area shape="poly" id="edge32_Node000028_Node000007" title=" " alt="" coords="1337,350,567,410,567,404,1337,344"/>
+<area shape="poly" id="edge34_Node000028_Node000008" title=" " alt="" coords="1352,356,635,483,634,478,1349,351"/>
+<area shape="poly" id="edge33_Node000028_Node000020" title=" " alt="" coords="1463,351,1589,395,1583,395,1462,356"/>
+<area shape="poly" id="edge37_Node000030_Node000019" title=" " alt="" coords="2182,277,1802,328,1801,323,2176,278"/>
+<area shape="poly" id="edge38_Node000030_Node000028" title=" " alt="" coords="2164,276,2155,280,1526,332,1526,327,2155,274,2169,276"/>
+<area shape="rect" id="Node000032" href="$telegramsendfile_8h.html" title=" " alt="" coords="1555,174,1698,201"/>
+<area shape="poly" id="edge40_Node000031_Node000032" title=" " alt="" coords="1409,124,1568,169,1563,169,1409,129"/>
+<area shape="poly" id="edge43_Node000032_Node000019" title=" " alt="" coords="1632,200,1645,236,1662,276,1687,314,1682,312,1658,278,1640,238,1629,204"/>
+<area shape="poly" id="edge42_Node000032_Node000028" title=" " alt="" coords="1592,201,1546,224,1502,251,1469,282,1442,315,1440,310,1465,279,1499,247,1544,219,1587,203"/>
+<area shape="rect" id="Node000033" title=" " alt="" coords="1512,249,1598,277"/>
+<area shape="poly" id="edge41_Node000032_Node000033" title=" " alt="" coords="1616,201,1579,241,1577,236,1612,203"/>
+<area shape="poly" id="edge46_Node000034_Node000015" title=" " alt="" coords="818,123,938,199,1002,241,997,241,935,204,817,129"/>
+<area shape="rect" id="Node000035" title=" " alt="" coords="948,174,1044,201"/>
+<area shape="poly" id="edge45_Node000034_Node000035" title=" " alt="" coords="833,124,949,168,944,168,833,129"/>
+<area shape="poly" id="edge49_Node000036_Node000015" title=" " alt="" coords="1046,124,1057,160,1060,181,1059,202,1048,237,1044,233,1054,201,1055,181,1052,161,1043,129"/>
+<area shape="poly" id="edge48_Node000036_Node000035" title=" " alt="" coords="1033,125,1013,162,1010,158,1029,128"/>
+<area shape="poly" id="edge52_Node000038_Node000028" title=" " alt="" coords="1235,199,1396,316,1391,315,1234,204"/>
+<area shape="poly" id="edge54_Node000039_Node000028" title=" " alt="" coords="1435,200,1428,311,1424,308,1431,203"/>
+<area shape="poly" id="edge56_Node000040_Node000019" title=" " alt="" coords="1767,276,1730,316,1728,311,1762,279"/>
+<area shape="poly" id="edge57_Node000040_Node000028" title=" " alt="" coords="1717,277,1503,324,1502,319,1711,278"/>
+<area shape="poly" id="edge59_Node000041_Node000028" title=" " alt="" coords="729,199,832,237,961,274,1056,293,1152,308,1325,330,1320,330,1152,314,1055,299,960,280,830,242,728,205"/>
+<area shape="poly" id="edge61_Node000042_Node000040" title=" " alt="" coords="2066,202,1856,248,1855,243,2060,202"/>
+<area shape="poly" id="edge63_Node000043_Node000019" title=" " alt="" coords="1971,277,1778,324,1778,318,1965,278"/>
+<area shape="poly" id="edge64_Node000043_Node000028" title=" " alt="" coords="1920,277,1526,328,1525,323,1915,278"/>
+<area shape="poly" id="edge66_Node000044_Node000032" title=" " alt="" coords="1798,126,1679,171,1677,165,1793,127"/>
+<area shape="poly" id="edge68_Node000045_Node000042" title=" " alt="" coords="2127,124,2128,160,2123,156,2124,128"/>
+<area shape="poly" id="edge76_Node000049_Node000024" title=" " alt="" coords="3179,353,2969,400,2968,394,3174,354"/>
+<area shape="poly" id="edge78_Node000050_Node000023" title=" " alt="" coords="2689,124,2696,173,2697,226,2691,277,2683,312,2679,308,2686,277,2692,225,2691,174,2686,128"/>
+<area shape="rect" id="Node000051" href="$telegraminlinekeyboardcallback_8h.html" title=" " alt="" coords="2838,325,3080,353"/>
+<area shape="poly" id="edge79_Node000050_Node000051" title=" " alt="" coords="2810,123,2969,144,3030,157,3051,164,3063,172,3074,191,3076,211,3070,232,3059,252,3026,288,2991,318,2989,314,3023,285,3054,249,3065,230,3070,211,3069,193,3060,175,3049,169,3029,162,2968,149,2810,128"/>
+<area shape="rect" id="Node000052" href="$telegrammsg_8h.html" title=" " alt="" coords="2561,174,2682,201"/>
+<area shape="poly" id="edge81_Node000050_Node000052" title=" " alt="" coords="2676,125,2644,164,2642,159,2672,127"/>
+<area shape="poly" id="edge80_Node000051_Node000024" title=" " alt="" coords="2949,352,2914,392,2912,387,2944,354"/>
+<area shape="rect" id="Node000053" href="$imessage_8h.html" title=" " alt="" coords="2580,249,2676,277"/>
+<area shape="poly" id="edge82_Node000052_Node000053" title=" " alt="" coords="2624,200,2628,235,2624,232,2621,204"/>
+<area shape="poly" id="edge83_Node000053_Node000023" title=" " alt="" coords="2637,275,2660,313,2655,310,2635,280"/>
 </map>

@@ -50,7 +50,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">qTbot<span id="projectnumber">&#160;0.2.123.6f57966</span>
+   <div id="projectname">qTbot<span id="projectnumber">&#160;0.2.125.007aa0f</span>
    </div>
    <div id="projectbrief">qTbot is base back end library for your c++ Qt projects.</div>
   </td>

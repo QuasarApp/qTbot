@@ -1,27 +1,27 @@
 <map id="qTbot::IJsonBasedObject" name="qTbot::IJsonBasedObject">
-<area shape="rect" id="Node000001" title="The IJsonBasedObject class This is base interface for all json base objects." alt="" coords="759,5,931,131"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1IJsonBasedUpdate.html" title="The IJsonBasedUpdate class This is an update that has a json structure." alt="" coords="336,271,513,376"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="746,100,657,134,612,156,569,181,514,225,468,272,464,269,511,221,566,176,609,151,655,129,744,95"/>
-<area shape="rect" id="Node000007" href="$classqTbot_1_1TelegramContact.html" title="The telegramcontact class contains information about user contact." alt="" coords="580,211,749,436"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="791,143,764,180,742,212,737,209,760,177,787,140"/>
-<area shape="rect" id="Node000008" href="$classqTbot_1_1TelegramFile.html" title="The TelegramFile class is base class for all files." alt="" coords="773,241,916,406"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="847,145,847,240,842,240,842,145"/>
-<area shape="rect" id="Node000012" href="$classqTbot_1_1TelegramInlineKeyBoardCallBack.html" title="The TelegramInlineKeyBoardCallBack class contains the data of a callback query that was received from..." alt="" coords="940,179,1152,468"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="904,140,942,187,938,190,900,143"/>
-<area shape="rect" id="Node000013" href="$classqTbot_1_1TelegramLocation.html" title="The TelegramLocation class is a simple struct with latitude and longitude." alt="" coords="1176,251,1351,396"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="945,84,999,98,1056,117,1114,143,1166,177,1201,210,1229,249,1225,252,1197,214,1163,181,1111,148,1054,122,997,103,943,89"/>
-<area shape="rect" id="Node000003" href="$classqTbot_1_1TelegramUpdate.html" title="The TelegramUpdate class contains base information about updates from telegram." alt="" coords="5,516,207,1041"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,387,281,447,249,481,220,518,209,534,205,531,216,514,245,478,277,443,343,383"/>
-<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramUpdateAnswer.html" title="The TelegramUpdateAnswer class This is a base message from the telegram server after an update reques..." alt="" coords="231,676,445,881"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="415,390,360,676,355,675,410,389"/>
-<area shape="rect" id="Node000005" href="$classqTbot_1_1iMessage.html" title="The iMessage class This is the main interface for all messages." alt="" coords="469,736,591,821"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="442,389,523,735,518,736,437,390"/>
-<area shape="rect" id="Node000006" href="$classqTbot_1_1TelegramMsg.html" title="The TelegramMsg class This class provides the general messages of telegram. The message object can co..." alt="" coords="457,1089,603,1455"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="533,835,533,1089,527,1089,527,835"/>
-<area shape="rect" id="Node000009" href="$classqTbot_1_1TelegramAudio.html" title="The TelegramAudio class This is implementation of the audio objects of telegram." alt="" coords="615,706,771,851"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="816,420,719,707,714,705,810,418"/>
-<area shape="rect" id="Node000010" href="$classqTbot_1_1TelegramDocument.html" title="The TelegramDocument class This is implementation of the documents objects of telegram." alt="" coords="795,716,982,841"/>
-<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="857,419,885,716,880,716,851,420"/>
-<area shape="rect" id="Node000011" href="$classqTbot_1_1TelegramImage.html" title="The TelegramImage class This is implementation of the photos of telegram." alt="" coords="1006,716,1166,841"/>
-<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="894,416,931,466,948,481,964,489,980,498,996,514,1026,563,1049,616,1066,669,1078,715,1073,717,1061,670,1044,618,1021,566,992,518,977,502,961,494,945,485,927,470,890,419"/>
+<area shape="rect" id="Node000001" title="The IJsonBasedObject class This is base interface for all json base objects." alt="" coords="746,5,914,145"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1IJsonBasedUpdate.html" title="The IJsonBasedUpdate class This is an update that has a json structure." alt="" coords="331,296,505,413"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="730,109,646,145,602,168,561,195,506,244,460,298,456,295,502,241,558,191,599,164,644,140,734,105"/>
+<area shape="rect" id="Node000007" href="$classqTbot_1_1TelegramContact.html" title="The telegramcontact class contains information about user contact." alt="" coords="571,229,737,480"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="771,160,751,194,728,231,724,228,747,191,774,155"/>
+<area shape="rect" id="Node000008" href="$classqTbot_1_1TelegramFile.html" title="The TelegramFile class is base class for all files." alt="" coords="761,263,900,447"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="831,157,833,264,828,262,829,162"/>
+<area shape="rect" id="Node000012" href="$classqTbot_1_1TelegramInlineKeyBoardCallBack.html" title="The TelegramInlineKeyBoardCallBack class contains the data of a callback query that was received from..." alt="" coords="924,193,1134,517"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="888,154,927,207,921,208,888,159"/>
+<area shape="rect" id="Node000013" href="$classqTbot_1_1TelegramLocation.html" title="The TelegramLocation class is a simple struct with latitude and longitude." alt="" coords="1158,274,1329,436"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="928,92,983,107,1040,128,1097,156,1148,191,1184,229,1212,275,1207,274,1180,232,1144,195,1094,160,1038,133,982,112,930,97"/>
+<area shape="rect" id="Node000003" href="$classqTbot_1_1TelegramUpdate.html" title="The TelegramUpdate class contains base information about updates from telegram." alt="" coords="5,565,204,1151"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="339,425,278,490,247,528,219,566,207,587,202,585,215,564,242,524,274,487,341,421"/>
+<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramUpdateAnswer.html" title="The TelegramUpdateAnswer class This is a base message from the telegram server after an update reques..." alt="" coords="229,744,440,972"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="407,425,356,745,350,743,405,430"/>
+<area shape="rect" id="Node000005" href="$classqTbot_1_1iMessage.html" title="The iMessage class This is the main interface for all messages." alt="" coords="463,811,581,905"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="434,425,515,811,510,811,432,430"/>
+<area shape="rect" id="Node000006" href="$classqTbot_1_1TelegramMsg.html" title="The TelegramMsg class This class provides the general messages of telegram. The message object can co..." alt="" coords="451,1199,594,1606"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="524,918,525,1200,520,1198,521,923"/>
+<area shape="rect" id="Node000009" href="$classqTbot_1_1TelegramAudio.html" title="The TelegramAudio class This is implementation of the audio objects of telegram." alt="" coords="604,777,757,939"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="800,459,707,779,702,776,797,463"/>
+<area shape="rect" id="Node000010" href="$classqTbot_1_1TelegramDocument.html" title="The TelegramDocument class This is implementation of the documents objects of telegram." alt="" coords="782,788,964,928"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="840,459,870,789,864,788,838,464"/>
+<area shape="rect" id="Node000011" href="$classqTbot_1_1TelegramImage.html" title="The TelegramImage class This is implementation of the photos of telegram." alt="" coords="988,788,1144,928"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="874,457,914,515,930,530,946,538,963,547,979,563,1011,618,1034,678,1050,736,1060,790,1055,788,1045,737,1029,679,1006,621,975,567,959,551,944,543,927,534,909,519,873,463"/>
 </map>

@@ -1,7 +1,7 @@
 <map id="qTbot::ITelegramBot" name="qTbot::ITelegramBot">
-<area shape="rect" id="Node000001" title="The ITelegramBot class This is the base implementation of all telegram bots." alt="" coords="5,672,275,1097"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1IBot.html" title="The IBot class Base interface for all chat&#45;bot objects." alt="" coords="30,119,250,624"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,638,143,672,137,672,137,638"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="107,5,173,71"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,85,143,119,137,119,137,85"/>
+<area shape="rect" id="Node000001" title="The ITelegramBot class This is the base implementation of all telegram bots." alt="" coords="5,737,272,1212"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1IBot.html" title="The IBot class Base interface for all chat&#45;bot objects." alt="" coords="30,126,248,689"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,701,141,738,136,737,138,707"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="108,5,170,78"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="139,90,141,126,136,126,139,95"/>
 </map>

@@ -1,17 +1,17 @@
 <map id="src/qTbot/src/public/qTbot/messages/telegrammsg.h" name="src/qTbot/src/public/qTbot/messages/telegrammsg.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="275,5,511,45"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html" title=" " alt="" coords="5,189,172,214"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="262,48,176,68,142,81,120,95,105,117,96,143,91,188,86,188,91,142,100,115,116,91,140,76,174,63,261,43"/>
-<area shape="rect" id="Node000003" href="$telegrammsg_8cpp.html" title=" " alt="" coords="130,93,381,133"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="352,55,287,96,284,91,349,51"/>
-<area shape="rect" id="Node000004" href="$telegramupdate_8h.html" title=" " alt="" coords="405,93,658,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="436,50,502,91,500,96,433,55"/>
-<area shape="rect" id="Node000007" href="$telegramrestbot_8cpp.html" title=" " alt="" coords="692,181,891,221"/>
-<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="525,42,599,62,671,91,703,111,733,135,777,179,773,183,729,139,700,115,669,96,597,67,523,47"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="421,139,185,184,148,191,147,186,184,179,420,133"/>
-<area shape="rect" id="Node000005" href="$itelegrambot_8cpp.html" title=" " alt="" coords="197,181,375,221"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="465,140,341,184,339,179,464,135"/>
-<area shape="rect" id="Node000006" href="$telegramupdate_8cpp.html" title=" " alt="" coords="400,181,668,221"/>
-<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="535,147,536,181,531,181,530,147"/>
-<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="602,135,735,179,734,184,601,140"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="273,5,508,50"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title=" " alt="" coords="5,199,171,227"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="255,51,173,73,140,86,118,100,102,123,94,150,90,200,85,198,88,149,97,121,114,96,137,81,171,68,260,48"/>
+<area shape="rect" id="Node000003" href="$telegrammsg_8cpp.html" title=" " alt="" coords="128,98,378,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="348,57,287,100,285,95,343,60"/>
+<area shape="rect" id="Node000004" href="$telegramupdate_8h.html" title=" " alt="" coords="403,98,656,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="437,56,499,98,494,98,436,61"/>
+<area shape="rect" id="Node000007" href="$telegramrestbot_8cpp.html" title=" " alt="" coords="689,191,887,235"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="524,45,598,65,669,96,701,117,730,141,774,191,769,189,726,145,698,121,667,100,596,70,523,50"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="404,149,185,193,148,201,147,196,183,188,403,144"/>
+<area shape="rect" id="Node000005" href="$itelegrambot_8cpp.html" title=" " alt="" coords="195,191,373,235"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="459,148,343,193,342,188,454,149"/>
+<area shape="rect" id="Node000006" href="$telegramupdate_8cpp.html" title=" " alt="" coords="397,191,664,235"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="532,156,532,192,528,189,528,160"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="606,146,729,190,723,190,605,151"/>
 </map>

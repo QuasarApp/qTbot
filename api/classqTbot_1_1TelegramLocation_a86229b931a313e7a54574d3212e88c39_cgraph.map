@@ -1,10 +1,10 @@
 <map id="qTbot::TelegramLocation::toQPoint" name="qTbot::TelegramLocation::toQPoint">
-<area shape="rect" id="Node000001" title="toQPoint This method converts the location data to the general qt class." alt="" coords="5,37,188,77"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramLocation.html#a196eec0f17f6b73e87f42d4c005dd2f0" title="latitude This is the float value of the latitude." alt="" coords="236,5,419,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,42,222,37,223,43,188,47"/>
-<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramLocation.html#a8b3ebc36c713bccbad1fa9e120742974" title="longitude This is the float value of the longitude." alt="" coords="236,69,419,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="188,67,223,72,222,77,188,73"/>
-<area shape="rect" id="Node000003" href="$classqTbot_1_1IJsonBasedObject.html#a4dbe2335c1a3b06547720e0d08a81294" title="rawJson Telegram uses a rest api with json objects. So all received messages are parsed into a json o..." alt="" coords="467,37,647,77"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,35,454,40,453,46,419,41"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="419,74,453,69,454,74,419,79"/>
+<area shape="rect" id="Node000001" title="toQPoint This method converts the location data to the general qt class." alt="" coords="5,40,187,85"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramLocation.html#a196eec0f17f6b73e87f42d4c005dd2f0" title="latitude This is the float value of the latitude." alt="" coords="235,5,416,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,46,222,43,217,44,188,51"/>
+<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramLocation.html#a8b3ebc36c713bccbad1fa9e120742974" title="longitude This is the float value of the longitude." alt="" coords="235,75,416,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="187,73,222,81,217,81,187,79"/>
+<area shape="rect" id="Node000003" href="$classqTbot_1_1IJsonBasedObject.html#a4dbe2335c1a3b06547720e0d08a81294" title="rawJson Telegram uses a rest api with json objects. So all received messages are parsed into a json o..." alt="" coords="464,40,643,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="417,39,451,46,446,46,416,44"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="416,81,446,79,451,78,417,86"/>
 </map>

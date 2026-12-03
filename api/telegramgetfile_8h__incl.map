@@ -1,20 +1,20 @@
 <map id="src/qTbot/src/private/requests/telegramgetfile.h" name="src/qTbot/src/private/requests/telegramgetfile.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="398,5,597,45"/>
-<area shape="rect" id="Node000002" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="411,93,584,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="500,46,500,79,495,79,495,46"/>
-<area shape="rect" id="Node000003" href="$irequest_8h.html" title=" " alt="" coords="296,167,424,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="476,121,396,163,393,158,474,116"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="503,240,563,265"/>
-<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="503,118,530,226,525,227,498,120"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="535,167,614,192"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="512,117,554,155,550,159,508,121"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,240,120,265"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="313,195,125,239,123,234,312,189"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="145,240,242,265"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="334,194,234,237,232,232,332,190"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="389,190,493,232,491,237,387,194"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="266,240,337,265"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="352,194,321,231,317,228,348,191"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="361,240,479,265"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="372,191,404,228,399,231,368,194"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="394,5,592,50"/>
+<area shape="rect" id="Node000002" href="$telegramsinglerquest_8h.html" title=" " alt="" coords="407,98,579,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="495,48,495,84,491,81,492,53"/>
+<area shape="rect" id="Node000003" href="$irequest_8h.html" title=" " alt="" coords="294,174,421,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,125,396,168,394,164,466,127"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="498,249,558,277"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="498,124,524,235,519,233,494,128"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="530,174,608,201"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="508,124,548,163,542,162,506,129"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,249,120,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="305,205,131,248,130,242,304,199"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="144,249,240,277"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="330,201,236,245,234,240,325,202"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="388,199,486,243,481,243,387,204"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="264,249,333,277"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="349,201,320,239,317,235,344,203"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="357,249,474,277"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="369,199,398,238,393,236,367,204"/>
 </map>

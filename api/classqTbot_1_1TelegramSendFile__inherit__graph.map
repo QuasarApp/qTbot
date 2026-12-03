@@ -1,11 +1,11 @@
 <map id="qTbot::TelegramSendFile" name="qTbot::TelegramSendFile">
-<area shape="rect" id="Node000001" title="The TelegramSendFile class is the base class for uploading files to the server." alt="" coords="141,532,315,657"/>
-<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramSendDocument.html" title="The TelegramSendDocument class sends a document into the chat." alt="" coords="5,705,224,791"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="175,670,148,707,144,703,171,667"/>
-<area shape="rect" id="Node000005" href="$classqTbot_1_1TelegramSendPhoto.html" title="The TelegramSendPhoto class is used for sending photos into the chat." alt="" coords="249,705,437,791"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="285,667,313,703,309,707,281,670"/>
-<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramSingleRquest.html" title="The TelegramSingleRquest class Is the base class for all single request commands with arguments." alt="" coords="126,359,330,484"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,498,231,532,225,532,225,498"/>
-<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html" title="The iRequest class Is main interface for all custom requests." alt="" coords="126,5,330,311"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="231,324,231,358,225,358,225,324"/>
+<area shape="rect" id="Node000001" title="The TelegramSendFile class is the base class for uploading files to the server." alt="" coords="139,581,310,720"/>
+<area shape="rect" id="Node000004" href="$classqTbot_1_1TelegramSendDocument.html" title="The TelegramSendDocument class sends a document into the chat." alt="" coords="5,768,220,863"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="171,730,146,770,142,767,167,734"/>
+<area shape="rect" id="Node000005" href="$classqTbot_1_1TelegramSendPhoto.html" title="The TelegramSendPhoto class is used for sending photos into the chat." alt="" coords="244,768,429,863"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="281,730,308,769,302,768,279,735"/>
+<area shape="rect" id="Node000002" href="$classqTbot_1_1TelegramSingleRquest.html" title="The TelegramSingleRquest class Is the base class for all single request commands with arguments." alt="" coords="124,394,325,533"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,545,227,582,222,581,224,550"/>
+<area shape="rect" id="Node000003" href="$classqTbot_1_1iRequest.html" title="The iRequest class Is main interface for all custom requests." alt="" coords="124,5,326,346"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="225,358,227,395,222,394,224,363"/>
 </map>
